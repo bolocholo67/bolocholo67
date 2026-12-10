@@ -12,7 +12,7 @@
   im izan mr papicholo<br>
   i like games<br>
   i forgor what i was gonna say<br>
-  anyway
+  anyway aslo anyonr can add me on dicsord i ts bolocholo67
 </p>
 
 <p align="center">
