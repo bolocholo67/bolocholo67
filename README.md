@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>somthing abuot me<br>
-  im izan mr papi cholo im 15<br>
+  im izan mr papicholo<br>
   i like games<br>
   i forgor what i was gonna say<br>
   anyway
