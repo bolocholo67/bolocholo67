@@ -1,4 +1,18 @@
+
 <p align="center">
-  <p align="center">
-  <img src="https://img.shields.io/badge/bums-69.2k-ff69b4?style=flat-square&labelColor=181818&color=ff69b4" />
+  <img src="https://img.shields.io/badge/bums-69.2k-69b4ff?style=flat-square&labelColor=181818&color=69b4ff" />
+</p>
+
+<p align="center">
+  <img src="./league-of-legends-nunu.gif" width="300">
+</p>
+
+<p align="center">
+  <img width="300" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31k2h7uegs3bsx27ylwj5frzap3y&theme=transparent&profile=off" />
+</p>
+
+<p align="center">
+  <a href="https://bolocholo67.atabook.org/">
+    <img src="https://img.shields.io/badge/sgin%20my%20aata-69b4ff?style=flat-square&labelColor=181818&color=69b4ff" />
+  </a>
 </p>
