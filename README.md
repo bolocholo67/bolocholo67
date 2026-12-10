@@ -18,6 +18,7 @@
 <p align="center">
   <img width="300" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31k2h7uegs3bsx27ylwj5frzap3y&theme=transparent&profile=off" />
 </p>
+thhank yuo djtj for hleping me wiht this
 
 <p align="center">
   <a href="https://bolocholo67.atabook.org/">
