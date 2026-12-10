@@ -6,6 +6,7 @@
   <b>somthing abuot me<br>
   im izan mr papicholo<br>
   i like games<br>
+  my frineds are the best 
   i forgor what i was gonna say<br>
   anyway aslo anyonr can add me on dicsord i ts bolocholo67
 </p>
