@@ -8,6 +8,14 @@
 </p>
 
 <p align="center">
+  <b>somthing abuot me<br>
+  im izan mr papi cholo im 15<br>
+  i like games<br>
+  i forgor what i was gonna say<br>
+  anyway
+</p>
+
+<p align="center">
   <img width="300" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31k2h7uegs3bsx27ylwj5frzap3y&theme=transparent&profile=off" />
 </p>
 
