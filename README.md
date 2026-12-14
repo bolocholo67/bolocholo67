@@ -11,6 +11,9 @@
   anyway aslo anyonr can add me on dicsord i ts bolocholo67
 </p>
     <p align="center">
+      <img width="200" src="Screenshot_20261214_144355_TikTok.webp" />
+    </p>
+    <p align="center">
 <img src="d4b1aa357354585f2d10fdfed48f69a9.gif" width="200">
 </p>
 <p align="center">
